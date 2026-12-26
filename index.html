@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Nike — Move Beyond</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nike.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="brand" href="https://www.nike.com/eg/" target="_top" aria-label="Nike home">
+      <!-- <span class="brand-mark" aria-hidden="true"></span> -->
+      <span>NIKE</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a class="active" href="#new">New</a>
+      <a href="#Featured">Featured</a>
+      <a href="#men">Men</a>
+      <a href="#women">Women</a>
+      <a href="#kids">Kids</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+      </button>
+      <button class="icon-btn bag-btn" id="bagBtn" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 9V6a3 3 0 016 0v3"></path></svg>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="new">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">SPRING / SUMMER 2026</p>
+        <h1 class="reveal">MOVE<br><span>BEYOND</span></h1>
+        <p class="hero-text reveal">Engineered for the pace ahead. Meet the new Air Max Dn8—bold comfort that moves with you.</p>
+        <div class="hero-actions reveal">
+          <a class="primary-btn" href="#collection">Shop collection <span>↓</span> </a>
+          <!-- <button class="play-btn" id="playBtn" type="button" aria-label="Play campaign">
+            <span class="play-icon">▶</span>
+            <span>Watch film</span> -->
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="heroVisual">
+        <div class="hero-orb"></div>
+        <span class="vertical-label">AIR MAX DN8</span>
+        <img class="hero-shoe" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=90" alt="Red Nike-style running shoe">
+        <div class="shoe-meta">
+           
+    </div>
+  </div>
+
+      <div class="hero-footer">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"><i></i></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>RUN YOUR RACE</span><b>✦</b><span>OWN THE MOMENT</span><b>✦</b><span>JUST DO IT</span><b>✦</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>RUN YOUR RACE</span><b>✦</b><span>OWN THE MOMENT</span><b>✦</b><span>JUST DO IT</span><b>✦</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>RUN YOUR RACE</span><b>✦</b><span>OWN THE MOMENT</span><b>✦</b><span>JUST DO IT</span><b>✦</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>RUN YOUR RACE</span><b>✦</b><span>OWN THE MOMENT</span><b>✦</b><span>JUST DO IT</span><b>✦</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">LATEST RELEASES</p>
+          <h2>FIND YOUR<br>EDGE</h2>
+        </div>
+        <div class="slider-controls">
+          <button id="prevBtn" aria-label="Previous products">←</button>
+          <button id="nextBtn" aria-label="Next products">→</button>
+        </div>
+      </div>
+
+      <div class="product-track" id="productTrack">
+        <article class="product-card" data-name="Air Max DN8" data-price="$180">
+          <div class="product-image coral">
+            <span class="product-tag">NEW</span>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Red running shoe">
+            <button class="quick-add" type="button" aria-label="Add Air Max DN8 to bag">+</button>
+          </div>
+          <div class="product-info"><div><h3>Air Max DN8</h3><p>Men's Shoes</p></div><strong>$180</strong></div>
+        </article>
+
+        <article class="product-card" data-name="Pegasus 41" data-price="$140">
+          <div class="product-image blue">
+            <span class="product-tag">TRENDING</span>
+            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=900&q=85" alt="Green running shoe">
+            <button class="quick-add" type="button" aria-label="Add Pegasus 41 to bag">+</button>
+          </div>
+          <div class="product-info"><div><h3>Pegasus 41</h3><p>Road Running Shoes</p></div><strong>$140</strong></div>
+        </article>
+
+        <article class="product-card" data-name="Vomero 18" data-price="$160">
+          <div class="product-image sand">
+            <span class="product-tag">MEMBER ACCESS</span>
+            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=85" alt="Neutral trainer">
+            <button class="quick-add" type="button" aria-label="Add Vomero 18 to bag">+</button>
+          </div>
+          <div class="product-info"><div><h3>Vomero 18</h3><p>Women's Shoes</p></div><strong>$160</strong></div>
+        </article>
+
+        <article class="product-card" data-name="Air Force 1 '07" data-price="$115">
+          <div class="product-image smoke">
+            <span class="product-tag">ICON</span>
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85" alt="White sneaker">
+            <button class="quick-add" type="button" aria-label="Add Air Force 1 to bag">+</button>
+          </div>
+          <div class="product-info"><div><h3>Air Force 1 '07</h3><p>Men's Shoes</p></div><strong>$115</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="campaign" id="men">
+      <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1800&q=85" alt="Athlete wearing running shoes">
+      <div class="campaign-overlay">
+        <p class="eyebrow">NIKE RUNNING</p>
+        <h2>NO FINISH<br>LINE</h2>
+        <a href="#collection" class="light-btn">Explore running <span>↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <div class="search-top">
+      <span class="search-brand">NIKE</span>
+      <button id="closeSearch" aria-label="Close search">×</button>
+    </div>
+    <div class="search-form">
+      <input id="searchInput" type="search" placeholder="Search Nike" autocomplete="off">
+      <button type="button">Search</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="nike.js"></script>
+</body>
+</html>
