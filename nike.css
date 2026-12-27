@@ -209,6 +209,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   height: 100%;
 }
 .hero-orb {
+  --orb-opacity: 1;
   position: absolute;
   width: min(42vw, 650px);
   aspect-ratio: 1;
@@ -218,7 +219,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border-radius: 50%;
   background: var(--orange);
   box-shadow: 0 40px 100px rgba(255,77,0,.16);
+  opacity: 0;
+  animation: orbAppear .55s ease 1.25s both;
   transition: transform .15s linear;
+}
+@keyframes orbAppear {
+  from { opacity: 0; }
+  to { opacity: var(--orb-opacity); }
 }
 .hero-shoe {
   position: absolute;
@@ -237,6 +244,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
   filter: contrast(1.08) saturate(.95);
   box-shadow: 0 40px 70px rgba(0,0,0,.45);
   transition: transform .15s linear;
+}
+.hero-shoe-arrival {
+  position: absolute;
+  inset: 0;
+  animation: shoeEnter 1.1s cubic-bezier(.2,.7,.25,1) .15s both;
+}
+@keyframes shoeEnter {
+  from { opacity: 0; transform: translateX(110%); }
+  to { opacity: 1; transform: translateX(0); }
 }
 .vertical-label {
   position: absolute;
@@ -277,10 +293,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .scroll-line i { display: block; width: 35%; height: 1px; background: white; animation: scrollLine 2s ease-in-out infinite; }
 @keyframes scrollLine { 0%,100% { transform: translateX(0); } 50% { transform: translateX(185%); } }
 .reveal { opacity: 0; transform: translateY(25px); animation: reveal .8s .2s forwards; }
+.hero-copy > .eyebrow.reveal,
+.hero-copy > h1.reveal,
+.hero-copy > .hero-text.reveal { animation-name: revealFromLeft; }
 .hero h1.reveal { animation-delay: .32s; }
 .hero-text.reveal { animation-delay: .48s; }
 .hero-actions.reveal { animation-delay: .62s; }
 @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+@keyframes revealFromLeft {
+  from { opacity: 0; transform: translateX(-45px); }
+  to { opacity: 1; transform: translateX(0); }
+}
 
 .ticker {
   height: 88px;
@@ -500,7 +523,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .primary-btn { height: 48px; }
   .play-btn > span:last-child { display: none; }
   .hero-visual { position: absolute; inset: 0; }
-  .hero-orb { width: 430px; right: -180px; top: 68%; opacity: .85; }
+  .hero-orb { --orb-opacity: .85; width: 430px; right: -180px; top: 68%; opacity: .85; }
   .hero-shoe {
     width: 590px;
     max-width: none;
@@ -524,4 +547,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .campaign h2 { font-size: 72px; letter-spacing: -4px; }
   .search-form { width: 88vw; }
   .search-form input { height: 70px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-shoe-arrival { animation: none; }
+  .hero-orb { animation: none; opacity: var(--orb-opacity); }
+  .hero-copy > .eyebrow.reveal,
+  .hero-copy > h1.reveal,
+  .hero-copy > .hero-text.reveal { opacity: 1; transform: none; animation: none; }
 }
