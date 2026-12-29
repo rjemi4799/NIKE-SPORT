@@ -160,6 +160,22 @@
     </div>
   </div>
 
+  <div class="bag-overlay" id="bagOverlay" aria-hidden="true"></div>
+  <aside class="bag-panel" id="bagPanel" aria-hidden="true" aria-labelledby="bagTitle">
+    <div class="bag-header">
+      <div>
+        <p class="eyebrow dark">YOUR SELECTION</p>
+        <h2 id="bagTitle">Shopping Bag</h2>
+      </div>
+      <button class="bag-close" id="closeBag" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+    <div class="bag-items" id="bagItems"></div>
+    <div class="bag-footer" id="bagFooter">
+      <div class="bag-total"><span>Subtotal</span><strong id="bagSubtotal">$0</strong></div>
+      <button class="bag-checkout" id="bagCheckout" type="button">Checkout <span>→</span></button>
+    </div>
+  </aside>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="nike.js"></script>
